@@ -38,6 +38,7 @@ Publish the website in the given URL.
 
 
 ## HOMEPAGE:
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 160345" src="https://github.com/user-attachments/assets/85aea124-691c-4684-a796-8111cb256967" />
 
 
 ## RESULT:
